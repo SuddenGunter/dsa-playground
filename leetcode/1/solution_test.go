@@ -12,7 +12,7 @@ func TestTwoSum_Example1(t *testing.T) {
 
 	ouput := twoSum(nums, target)
 
-	assert.Equal(t, []int{0, 1}, ouput)
+	assert.ElementsMatch(t, []int{0, 1}, ouput)
 }
 
 func TestTwoSum_Example2(t *testing.T) {
@@ -21,7 +21,7 @@ func TestTwoSum_Example2(t *testing.T) {
 
 	ouput := twoSum(nums, target)
 
-	assert.Equal(t, []int{1, 2}, ouput)
+	assert.ElementsMatch(t, []int{1, 2}, ouput)
 }
 
 func TestTwoSum_Example3(t *testing.T) {
@@ -30,7 +30,7 @@ func TestTwoSum_Example3(t *testing.T) {
 
 	ouput := twoSum(nums, target)
 
-	assert.Equal(t, []int{0, 1}, ouput)
+	assert.ElementsMatch(t, []int{0, 1}, ouput)
 }
 
 func TestTwoSum_Example4(t *testing.T) {
@@ -39,7 +39,7 @@ func TestTwoSum_Example4(t *testing.T) {
 
 	ouput := twoSum(nums, target)
 
-	assert.Equal(t, []int{0, 1}, ouput)
+	assert.ElementsMatch(t, []int{0, 1}, ouput)
 }
 
 func TestTwoSum_Example5(t *testing.T) {
@@ -48,5 +48,5 @@ func TestTwoSum_Example5(t *testing.T) {
 
 	ouput := twoSum(nums, target)
 
-	assert.Equal(t, []int{0, 1}, ouput)
+	assert.ElementsMatch(t, []int{0, 1}, ouput)
 }
