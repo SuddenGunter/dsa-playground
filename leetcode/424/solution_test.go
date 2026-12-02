@@ -23,5 +23,9 @@ func TestExample4(t *testing.T) {
 }
 
 func TestExample5(t *testing.T) {
+	assert.Equal(t, 1, characterReplacement("BAB", 0))
+}
+
+func TestExample6(t *testing.T) {
 	assert.Equal(t, 3, characterReplacement("AAA", 10))
 }
